@@ -1,0 +1,39 @@
+name: Report a bug
+description: Something broke, crashed or looks wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping make Comfy Server better. Please don't paste passwords, keys or server addresses you want kept private.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which app?
+      options: [Windows, Linux, iPhone or iPad, Mac, Apple TV]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Settings > About shows it.
+      placeholder: "1.0.0"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      placeholder: |
+        1. Open ...
+        2. Tap ...
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or crash info
+      description: Drag images here. On Windows, attach %LOCALAPPDATA%\Comfy Server\last-crash.txt if it exists.

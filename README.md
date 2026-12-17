@@ -1,1 +1,36 @@
-Comfy Server downloads
+# Comfy Server
+
+A calm, cozy way to look after your home server. Free downloads for every platform.
+
+## Download
+
+| Platform | Get it |
+|---|---|
+| **Windows 11** (x64) | [ComfyServer-Setup-x64.exe](https://github.com/NVMDCorporation/comfy-server-releases/releases/latest/download/ComfyServer-Setup-x64.exe) |
+| **Linux** (any distro, Flatpak) | [ComfyServer.flatpak](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.10-linux/ComfyServer-1.0.10.flatpak) |
+| **Arch / CachyOS** | [comfy-server-1.0-10-x86_64.pkg.tar.xz](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.10-linux/comfy-server-1.0-10-x86_64.pkg.tar.xz) |
+| **iPhone, iPad, Mac, Apple TV** | TestFlight beta link coming soon |
+
+All versions: [Releases](https://github.com/NVMDCorporation/comfy-server-releases/releases)
+
+### Windows
+Run the Setup file. Windows may show "Windows protected your PC" because the installer isn't code-signed yet: click **More info**, then **Run anyway**.
+
+### Linux (Flatpak)
+```
+flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+flatpak install --user ComfyServer-1.0.10.flatpak
+flatpak run app.comfyserver.ComfyServer
+```
+The first install downloads the GNOME runtime from Flathub (about 1 GB).
+
+### Arch / CachyOS
+```
+sudo pacman -U comfy-server-1.0-10-x86_64.pkg.tar.xz
+```
+
+## Feedback
+
+Found a bug or have an idea? [Open a report](https://github.com/NVMDCorporation/comfy-server-releases/issues/new/choose). You'll need a free GitHub account.
+
+On iPhone, iPad and Mac you can also send feedback with a screenshot straight from TestFlight.
