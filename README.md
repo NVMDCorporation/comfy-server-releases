@@ -2,6 +2,13 @@
 
 A calm, cozy way to look after your home server. Free downloads for every platform.
 
+![Dashboard](screenshots/dashboard.png)
+
+<p>
+  <img src="screenshots/servers.png" width="49%" alt="Servers">
+  <img src="screenshots/terminal.png" width="49%" alt="Terminal">
+</p>
+
 ## Download
 
 | Platform | Get it |
