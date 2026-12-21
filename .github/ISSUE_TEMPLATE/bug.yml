@@ -36,4 +36,4 @@ body:
     id: extra
     attributes:
       label: Screenshots or crash info
-      description: Drag images here. On Windows, attach %LOCALAPPDATA%\Comfy Server\last-crash.txt if it exists.
+      description: Drag images here. On Windows, attach %LOCALAPPDATA%\Comfy Server\last-crash.txt if it exists. This page is public and the file may contain server names or addresses, so look through it first.
