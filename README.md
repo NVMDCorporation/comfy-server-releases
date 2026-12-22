@@ -16,9 +16,12 @@ A calm, cozy way to look after your home server. Free downloads for every platfo
 | **Windows 11** (x64) | [ComfyServer-Setup-x64.exe](https://github.com/NVMDCorporation/comfy-server-releases/releases/latest/download/ComfyServer-Setup-x64.exe) |
 | **Linux** (any distro, Flatpak) | [ComfyServer.flatpak](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.11-linux/ComfyServer-1.0.11.flatpak) |
 | **Arch / CachyOS** | [comfy-server-1.0.11-1-x86_64.pkg.tar.zst](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.11-linux/comfy-server-1.0.11-1-x86_64.pkg.tar.zst) |
-| **iPhone, iPad, Mac, Apple TV** | TestFlight beta link coming soon |
+| **iPhone, iPad, Mac, Apple TV** | [Join the TestFlight beta](https://testflight.apple.com/join/jc7Qdr5b) |
 
 All versions: [Releases](https://github.com/NVMDCorporation/comfy-server-releases/releases)
+
+### iPhone, iPad, Mac, Apple TV
+Install [TestFlight](https://apps.apple.com/app/testflight/id899247664) from the App Store, then open the [beta link](https://testflight.apple.com/join/jc7Qdr5b) on your device and tap **Accept**.
 
 ### Windows
 Run the Setup file. Windows may show "Windows protected your PC" because the installer isn't code-signed yet: click **More info**, then **Run anyway**.
