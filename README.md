@@ -14,8 +14,8 @@ A calm, cozy way to look after your home server. Free downloads for every platfo
 | Platform | Get it |
 |---|---|
 | **Windows 11** (x64) | [ComfyServer-Setup-x64.exe](https://github.com/NVMDCorporation/comfy-server-releases/releases/latest/download/ComfyServer-Setup-x64.exe) |
-| **Linux** (any distro, Flatpak) | [ComfyServer.flatpak](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.11-linux/ComfyServer-1.0.11.flatpak) |
-| **Arch / CachyOS** | [comfy-server-1.0.11-1-x86_64.pkg.tar.zst](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.11-linux/comfy-server-1.0.11-1-x86_64.pkg.tar.zst) |
+| **Linux** (any distro, Flatpak) | [ComfyServer.flatpak](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.12-linux/ComfyServer-1.0.12.flatpak) |
+| **Arch / CachyOS** | [comfy-server-1.0.12-1-x86_64.pkg.tar.zst](https://github.com/NVMDCorporation/comfy-server-releases/releases/download/v1.0.12-linux/comfy-server-1.0.12-1-x86_64.pkg.tar.zst) |
 | **iPhone, iPad, Mac, Apple TV** | [Join the TestFlight beta](https://testflight.apple.com/join/jc7Qdr5b) |
 
 All versions: [Releases](https://github.com/NVMDCorporation/comfy-server-releases/releases)
@@ -29,14 +29,14 @@ Run the Setup file. Windows may show "Windows protected your PC" because the ins
 ### Linux (Flatpak)
 ```
 flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-flatpak install --user ComfyServer-1.0.11.flatpak
+flatpak install --user ComfyServer-1.0.12.flatpak
 flatpak run app.comfyserver.ComfyServer
 ```
 The first install downloads the GNOME runtime from Flathub (about 1 GB).
 
 ### Arch / CachyOS
 ```
-sudo pacman -U comfy-server-1.0.11-1-x86_64.pkg.tar.zst
+sudo pacman -U comfy-server-1.0.12-1-x86_64.pkg.tar.zst
 ```
 
 ## Feedback
